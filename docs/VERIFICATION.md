@@ -38,4 +38,6 @@ Physical devices, fold behavior, subjective audio/balance, thermal/performance a
 
 Packaging precheck: 42,083,074,048 bytes free on the shared C: volume (39.19 GiB). No prior user files or caches were removed, moved or modified.
 
-Generated splash illustration is marketing art. Screenshot evidence will use actual framebuffer captures and identify installed APK SHA256 and exact dimensions. Logical phone/tablet profiles are not physical-device validation.
+Generated splash illustration is marketing art. Screenshot evidence uses actual framebuffer captures and identifies installed APK SHA256 and exact dimensions. Logical phone/tablet profiles are not physical-device validation.
+
+Final follow-through: the nine-delivery daily quest paid 65 stamps once and rejected a duplicate claim; all six map pages were traversed. APK v2 signature verification, APK 16 KB ZIP alignment (`zipalign -c -P 16 4`), and full APK/AAB ZIP CRC checks passed. The UI fixture now explicitly releases its two temporary InputEvent resources before shutdown; its final local run passed nine checks and exited without leaked-resource diagnostics. The review embed loads only on user request so it does not steal initial page focus. Both tablet Home captures were repeated after startup settled; all 18 curated PNG hashes match their receipts and the installed final APK digest.

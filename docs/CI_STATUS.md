@@ -1,5 +1,11 @@
 # CI status
 
-Prepared `.github/workflows/ci.yml` validates gameplay/persistence/entry, achievement ZIP, source audit and Web export on a hosted runner, then builds development APK/AAB. Templates are also retained under `ci/workflow-templates`.
+Public repository: https://github.com/EthannYakabuski/snowpost-slide
 
-Publication and exact-revision hosted result are pending. Existing authentication will be used without credential or scope changes. A previous game's workflow publication encountered an OAuth scope boundary; that is historical evidence, not a claimed outcome for this repository.
+The existing authentication accepted both sanitized source and `.github/workflows/ci.yml`. The hosted workflow is active: https://github.com/EthannYakabuski/snowpost-slide/actions/workflows/ci.yml
+
+It runs gameplay/persistence/startup tests, isolated platform callback fixtures, achievement ZIP checks, source audit and Web export, followed by development APK/AAB exports and native alignment checks. It uses standard GitHub-hosted Ubuntu runners, no self-hosted runner or paid service, and three-day artifact retention. The immutable final commit, run URL and observed conclusion are recorded in the delivery's `verification/handoff.json` and task handoff.
+
+The initial hosted run 47557644524 passed import and model checks, then caught two retained InputEvent resources in the UI test's shutdown. The fixture now explicitly releases those temporary events; the subsequent local run passed all nine assertions with a clean engine exit. This changes test cleanup, not the exported gameplay.
+
+The manual Pages workflow is preserved under `ci/workflow-templates/pages.yml`. Repository Pages settings were not enabled or changed, and no live Pages URL is claimed. Local review and playable Web output are under `build/site`.

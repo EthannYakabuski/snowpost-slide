@@ -35,6 +35,7 @@ func run() -> void:
 	game.reward_waiting=true;root.get_node("Services").reward_finished.emit(true)
 	check(game.model.shots==2,"duplicate earned fixture cannot add more shots")
 	var f=FileAccess.open("res://build/ui-tests.json",FileAccess.WRITE);f.store_string(JSON.stringify({"checks":checks,"failures":failures,"scope":"Godot input/lifecycle fixtures; not real device gestures or native SDK proof"},"  "));f.close()
+	down=null;up=null
 	game.free();await process_frame
 	print("UI_CHECKS ",checks," failures=",failures.size())
 	quit(0 if failures.is_empty() else 1)
