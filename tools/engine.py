@@ -10,4 +10,5 @@ run=subprocess.run([godot,'--headless','--path',str(R),'--log-file',str(log),*ar
 text=run.stdout+'\n'+(log.read_text(errors='replace') if log.exists() else '')
 errors=[line for line in text.splitlines() if any(k in line for k in ['SCRIPT ERROR','Parse Error','Assertion failed','ERROR:','instances leaked','resources still in use']) and 'Failed to read the root certificate store' not in line]
 print('\n'.join(dict.fromkeys(errors)) if errors else f'{label}: PASS (engine exit {run.returncode})')
+if errors:print(text[-12000:])
 sys.exit(1 if errors or run.returncode else 0)

@@ -29,7 +29,7 @@ jobs:
           touch build/.gdignore
           python tools/engine.py import --editor --import --quit
           python tools/engine.py model --script tests/test_game.gd -- --qa-profile=user://qa-snowpost-test.json
-          python tools/engine.py ui --script tests/test_ui.gd -- --qa-profile=user://qa-snowpost-ui.json
+          python tools/engine.py ui --verbose --script tests/test_ui.gd -- --qa-profile=user://qa-snowpost-ui.json
           python tools/engine.py smoke --quit-after 60
           python platform/tests/run_tests.py --godot "$GODOT"
           python tools/build_achievement_import.py --check
