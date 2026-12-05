@@ -11,6 +11,9 @@ func run() -> void:
 	root.add_child(game)
 	await process_frame
 	game.profile.data=SnowProfile.defaults()
+	# Input/lifecycle fixture: the headless dummy audio backend is outside its scope.
+	game.profile.data.sound=false
+	game.profile.data.music=false
 	game.start_route(1)
 	game.press(SnowModel.START+Vector2(25,0));game.release(SnowModel.START+Vector2(25,0))
 	check(game.model.used==0,"off-center tap cannot consume a parcel")
@@ -37,8 +40,6 @@ func run() -> void:
 	var f=FileAccess.open("res://build/ui-tests.json",FileAccess.WRITE);f.store_string(JSON.stringify({"checks":checks,"failures":failures,"scope":"Godot input/lifecycle fixtures; not real device gestures or native SDK proof"},"  "));f.close()
 	down=null;up=null
 	game.free()
-	# AudioStreamPlayer.stop() releases its Ogg playback on the audio mixing thread.
-	# Let that bounded teardown complete before ending the headless fixture process.
-	await create_timer(0.25).timeout
+	await process_frame
 	print("UI_CHECKS ",checks," failures=",failures.size())
 	quit(0 if failures.is_empty() else 1)
