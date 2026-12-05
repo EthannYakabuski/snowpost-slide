@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "points_status": "Proposed prototype points; not imported.",
+  "achievements": [
+    {
+      "id": "first_post",
+      "name": "First Post",
+      "description": "Complete your first route.",
+      "metric": "wins",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 5
+    },
+    {
+      "id": "pine_post",
+      "name": "Pine Postmaster",
+      "description": "Complete six campaign routes.",
+      "metric": "campaign",
+      "threshold": 6,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 20
+    },
+    {
+      "id": "winter_network",
+      "name": "Winter Network",
+      "description": "Complete all 36 campaign routes.",
+      "metric": "campaign",
+      "threshold": 36,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 100
+    },
+    {
+      "id": "warm_wishes",
+      "name": "Warm Wishes",
+      "description": "Deliver 10 parcels.",
+      "metric": "deliveries",
+      "threshold": 10,
+      "type": "INCREMENTAL",
+      "steps": 10,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "mail_bag",
+      "name": "Full Mailbag",
+      "description": "Deliver 50 parcels.",
+      "metric": "deliveries",
+      "threshold": 50,
+      "type": "INCREMENTAL",
+      "steps": 50,
+      "revealed": true,
+      "points": 20
+    },
+    {
+      "id": "postal_hero",
+      "name": "Postal Hero",
+      "description": "Deliver 200 parcels.",
+      "metric": "deliveries",
+      "threshold": 200,
+      "type": "INCREMENTAL",
+      "steps": 200,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "first_bank",
+      "name": "Off the Rails",
+      "description": "Make 10 rail or rock bounces.",
+      "metric": "banks",
+      "threshold": 10,
+      "type": "INCREMENTAL",
+      "steps": 10,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "bank_master",
+      "name": "Bank Master",
+      "description": "Make 100 rail or rock bounces.",
+      "metric": "banks",
+      "threshold": 100,
+      "type": "INCREMENTAL",
+      "steps": 100,
+      "revealed": true,
+      "points": 40
+    },
+    {
+      "id": "on_target",
+      "name": "On the Button",
+      "description": "Stop within 15 pixels of a target.",
+      "metric": "bullseyes",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "dead_center",
+      "name": "Dead Center",
+      "description": "Land 25 bullseyes.",
+      "metric": "bullseyes",
+      "threshold": 25,
+      "type": "INCREMENTAL",
+      "steps": 25,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "three_stamps",
+      "name": "Three Gold Stamps",
+      "description": "Earn a three-star route.",
+      "metric": "perfect_routes",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "special_service",
+      "name": "Special Service",
+      "description": "Earn 18 campaign stars.",
+      "metric": "total_stars",
+      "threshold": 18,
+      "type": "INCREMENTAL",
+      "steps": 18,
+      "revealed": true,
+      "points": 25
+    },
+    {
+      "id": "golden_route",
+      "name": "Golden Route",
+      "description": "Earn 108 campaign stars.",
+      "metric": "total_stars",
+      "threshold": 108,
+      "type": "INCREMENTAL",
+      "steps": 108,
+      "revealed": true,
+      "points": 100
+    },
+    {
+      "id": "tinkerer",
+      "name": "Sled Tinkerer",
+      "description": "Buy your first upgrade.",
+      "metric": "upgrades",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "workshop",
+      "name": "Winter Workshop",
+      "description": "Buy 12 upgrade ranks.",
+      "metric": "upgrades",
+      "threshold": 12,
+      "type": "INCREMENTAL",
+      "steps": 12,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "courier",
+      "name": "Trusted Courier",
+      "description": "Reach postal rank 3.",
+      "metric": "level",
+      "threshold": 3,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 15
+    },
+    {
+      "id": "postmaster",
+      "name": "Village Postmaster",
+      "description": "Reach postal rank 6.",
+      "metric": "level",
+      "threshold": 6,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "daily_post",
+      "name": "Daily Post",
+      "description": "Finish one daily route.",
+      "metric": "daily",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 15
+    },
+    {
+      "id": "daily_regular",
+      "name": "Regular Service",
+      "description": "Finish daily routes on seven dates.",
+      "metric": "daily",
+      "threshold": 7,
+      "type": "INCREMENTAL",
+      "steps": 7,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "night_shift",
+      "name": "Night Shift",
+      "description": "Score 1000 in an endless shift.",
+      "metric": "endless_best",
+      "threshold": 1000,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 50
+    }
+  ],
+  "leaderboards": [
+    {
+      "id": "postal_stars",
+      "name": "Winter Route Stars",
+      "description": "Total campaign stars",
+      "metric": "total_stars",
+      "order": "LARGER_IS_BETTER",
+      "format": "NUMERIC"
+    },
+    {
+      "id": "endless_post",
+      "name": "Endless Postal Shift",
+      "description": "Best endless score",
+      "metric": "endless_best",
+      "order": "LARGER_IS_BETTER",
+      "format": "NUMERIC"
+    },
+    {
+      "id": "postal_xp",
+      "name": "Postmaster Experience",
+      "description": "Lifetime postal XP",
+      "metric": "xp",
+      "order": "LARGER_IS_BETTER",
+      "format": "NUMERIC"
+    }
+  ]
+}

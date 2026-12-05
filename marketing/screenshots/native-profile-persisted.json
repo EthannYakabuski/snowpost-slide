@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:50:48.205445+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "24dc8d5e6c75495c6488b377332bbb06324279f3df7f72b9148dfbfe3dbe8739",
+  "file": "marketing/screenshots/native-profile-persisted.png",
+  "profile": "phone",
+  "density_dpi": 440,
+  "screen": "home",
+  "physical_device_validation": false
+}

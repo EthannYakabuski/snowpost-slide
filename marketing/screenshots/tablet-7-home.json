@@ -1,0 +1,13 @@
+{
+  "width": 1200,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T19:05:28.698825+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "2a58874d0c53d713c03b72307a7c46339fe46aeafdb2bce0b06fbf5b68a3ae9a",
+  "file": "marketing/screenshots/tablet-7-home.png",
+  "profile": "tablet-7",
+  "density_dpi": 320,
+  "screen": "home",
+  "physical_device_validation": false
+}

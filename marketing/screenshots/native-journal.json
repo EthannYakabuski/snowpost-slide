@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:50:57.422949+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "9799ed1724987b9de1ade97bcf87cef819c9426b2baa74a1118ffcf43a4c8a0b",
+  "file": "marketing/screenshots/native-journal.png",
+  "profile": "phone",
+  "density_dpi": 440,
+  "screen": "journal",
+  "physical_device_validation": false
+}

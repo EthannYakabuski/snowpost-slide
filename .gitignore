@@ -1,0 +1,16 @@
+.godot/
+build/
+android/build/
+android/.build_version
+*.private.*
+*.log
+__pycache__/
+*.keystore
+*.jks
+.env*
+INITIAL_VECTOR_PROMPT.txt
+*.b64
+tools/bootstrap.py
+AGENTS.md
+marketing/**/*.translation
+marketing/**/*.import

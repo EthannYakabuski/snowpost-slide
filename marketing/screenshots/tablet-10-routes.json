@@ -1,0 +1,13 @@
+{
+  "width": 1600,
+  "height": 2560,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:59:47.788870+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "e2c182498bd87e32ce6f586515d13c24c82db4fa303f041d29a0b1c70369108c",
+  "file": "marketing/screenshots/tablet-10-routes.png",
+  "profile": "tablet-10",
+  "density_dpi": 300,
+  "screen": "map",
+  "physical_device_validation": false
+}

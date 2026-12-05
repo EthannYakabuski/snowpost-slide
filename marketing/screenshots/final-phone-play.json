@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:45:17.283506+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "ed72a4e89e6e4e76978adca00d79d688eba0596c6cb82edc27ce2a77fab11846",
+  "file": "marketing/screenshots/final-phone-play.png",
+  "profile": "phone",
+  "density_dpi": 440,
+  "screen": "play",
+  "physical_device_validation": false
+}

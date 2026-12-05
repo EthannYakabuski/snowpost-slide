@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:51:37.497872+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "f119f6e3b8d9b7a335f4e2db83b75e4e603affa17bacec221c3028976605fc6d",
+  "file": "marketing/screenshots/native-map.png",
+  "profile": "phone",
+  "density_dpi": 440,
+  "screen": "map",
+  "physical_device_validation": false
+}

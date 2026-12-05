@@ -1,0 +1,185 @@
+{
+  "result": "PASS - local static validation only",
+  "achievement_count": 20,
+  "entry_count": 22,
+  "total_points": 690,
+  "points_reserved": 1310,
+  "default_locale": "en-US",
+  "localization_rows": 0,
+  "zip_bytes": 515611,
+  "zip_sha256": "ba002d9de25e1363bbf53d1ea268d7eb6560fffa3a8e34894e040499127e7d88",
+  "console_upload_performed": false,
+  "console_acceptance_verified": false,
+  "files": [
+    {
+      "name": "AchievementsIconsMappings.csv",
+      "bytes": 612,
+      "sha256": "b4778e76d3189035d1f1f3ab759f6dadeb42881ad8921b5852d88a21724d6a40"
+    },
+    {
+      "name": "AchievementsMetadata.csv",
+      "bytes": 1266,
+      "sha256": "16865c72fab15de7e975b7c59130d5ad4688ae9d1757685151c687c2b3f2428e"
+    },
+    {
+      "name": "bank_master.png",
+      "bytes": 20458,
+      "sha256": "32be1acb5320f1c30b2aec725d6db482d721d1755627886a69c11b24bb0f46eb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "courier.png",
+      "bytes": 19092,
+      "sha256": "4dea111dd529bcd1841b7186866abdb5f8ddc8ac0fbbe44c4cf2021d36d9c936",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "daily_post.png",
+      "bytes": 25990,
+      "sha256": "816d07d6b3fc70f37665d80289882022cde1138e7ec18af00cfa27fefafd2273",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "daily_regular.png",
+      "bytes": 34623,
+      "sha256": "8c9ef424f71bc256dea70934315fa748178353864b7e420769e70e547dd480ba",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "dead_center.png",
+      "bytes": 26305,
+      "sha256": "ad42a56c03903401036d64f9f3e95d5168aba01f978710dcd039c1b4f00b12d4",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "first_bank.png",
+      "bytes": 32721,
+      "sha256": "fdcbc088e81c4c5cf3c843b0a18ae823cbb5f3a4f9d07062b0a3abc62c6fc3d0",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "first_post.png",
+      "bytes": 21893,
+      "sha256": "19b66e2fd0fde1672953101f669d8338531eb1823282f949c92eb910a0ecb156",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "golden_route.png",
+      "bytes": 23515,
+      "sha256": "673d10e0c8b8498d6f3294986ee814a61f00cd97387b59ce5ead6e3429b1d668",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "mail_bag.png",
+      "bytes": 23796,
+      "sha256": "1ad6857b2c76af4deb869304cf05f77b458df4673e6dc207fdde127804ae486c",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "night_shift.png",
+      "bytes": 20649,
+      "sha256": "cc8e9d3d030cc2b7f06a0c1b4845ec669105b2ab87568fa985153ebfba6583d0",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "on_target.png",
+      "bytes": 23625,
+      "sha256": "129b68080ba30110890a7cfa0e66827ee2ee85d51d6b7fd19472a3b95cadd809",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "pine_post.png",
+      "bytes": 25129,
+      "sha256": "6badb580274febc84a6e789104edd7d9f42d31bd95a748e3e0dfe3346f86263a",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "postal_hero.png",
+      "bytes": 23986,
+      "sha256": "f74b4948901a03a8e83118b185ad24e805934e43bd47ac382b2bb785dccb94aa",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "postmaster.png",
+      "bytes": 22770,
+      "sha256": "cdfb25d19f78ac47b13e03d72cabcc8b26192b4dc7d94a55e6ea5296e5f216f5",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "special_service.png",
+      "bytes": 19707,
+      "sha256": "e6e9368b9561241dbccaea217ca9f5be68de085dedadae01a13c6e79ef80598a",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "three_stamps.png",
+      "bytes": 31181,
+      "sha256": "094ea04669bced30cd5ebd8b8ce71de182bedb91d6d6feb19c04b0ea8a2bea3b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "tinkerer.png",
+      "bytes": 26151,
+      "sha256": "432388f14b985d157bd62ee95e239368a09670f53ab86a4ce241ae06d09301f4",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "warm_wishes.png",
+      "bytes": 20501,
+      "sha256": "ed0e2aa5b60b7af394aee12389cdbc927ccea121d5c50e79882ef066d09af041",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "winter_network.png",
+      "bytes": 34448,
+      "sha256": "0d72f76938443a495722440080e53d352fe864c9659a2a4b2f0dbdce7d8a23be",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "workshop.png",
+      "bytes": 34813,
+      "sha256": "22fa630f3d98a164a35e56fdeb43053afeff67d9d7f43a5d6aed1e518d49e701",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "deterministic_rebuild_verified": true,
+  "standard_achievements": 10,
+  "incremental_achievements": 10,
+  "checked_at_utc": "2026-12-05T18:36:25.181882+00:00",
+  "catalog_sha256": "7e31a9723cee9117615d10038ffd8beae1e96ecda4268cca424458327591089e",
+  "sources_checked_date": "2026-12-05",
+  "official_sources": [
+    "https://developer.android.com/games/pgs/integrate-achievements#zip-file-guidelines",
+    "https://developer.android.com/games/pgs/achievements#points_and_experience_points",
+    "https://support.google.com/googleplay/android-developer/answer/2990418?hl=en"
+  ],
+  "schema_convention": "Owner-confirmed Beacon plural IconsMappings",
+  "reference_archive_sha256": "856729c69788cb15340513ee3e911697d1485b66681646e4e5ce860ad3a9db5f",
+  "points_and_states_status": "Proposed catalog values preserved; owner review before Console import",
+  "archive_compression": "Stored entries; original PNG compression retained; zlib-version-independent ZIP generation",
+  "conservative_limits": {
+    "each_file_bytes_exclusive": 1000000,
+    "zip_bytes_exclusive": 200000000,
+    "max_files": 202
+  }
+}

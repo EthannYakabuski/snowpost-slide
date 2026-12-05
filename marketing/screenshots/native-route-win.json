@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:46:44.449097+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "c53e04f07d17126d49bdca86ba4ce758e29b5e757d5464aa87d8e2c0faaa3e8f",
+  "file": "marketing/screenshots/native-route-win.png",
+  "profile": "phone",
+  "density_dpi": 440,
+  "screen": "result",
+  "physical_device_validation": false
+}

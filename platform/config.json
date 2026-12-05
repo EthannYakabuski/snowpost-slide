@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "admob": {
+    "test_mode": true,
+    "app_id": "ca-app-pub-3940256099942544~3347511713",
+    "banner_unit_id": "",
+    "interstitial_unit_id": "",
+    "rewarded_unit_id": "",
+    "tag_for_under_age_of_consent": false
+  },
+  "play_games": {
+    "enabled": false,
+    "game_id": "",
+    "achievements": {
+      "first_post": "",
+      "pine_post": "",
+      "winter_network": "",
+      "warm_wishes": "",
+      "mail_bag": "",
+      "postal_hero": "",
+      "first_bank": "",
+      "bank_master": "",
+      "on_target": "",
+      "dead_center": "",
+      "three_stamps": "",
+      "special_service": "",
+      "golden_route": "",
+      "tinkerer": "",
+      "workshop": "",
+      "courier": "",
+      "postmaster": "",
+      "daily_post": "",
+      "daily_regular": "",
+      "night_shift": ""
+    },
+    "leaderboards": {
+      "postal_stars": "",
+      "endless_post": "",
+      "postal_xp": ""
+    }
+  }
+}

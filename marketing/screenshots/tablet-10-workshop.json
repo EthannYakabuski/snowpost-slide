@@ -1,0 +1,13 @@
+{
+  "width": 1600,
+  "height": 2560,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:59:56.640269+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "4d818f8031ea736819416617f500254eff560f660ef0b6cd509e1a041511dfde",
+  "file": "marketing/screenshots/tablet-10-workshop.png",
+  "profile": "tablet-10",
+  "density_dpi": 300,
+  "screen": "workshop",
+  "physical_device_validation": false
+}

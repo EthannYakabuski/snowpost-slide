@@ -1,0 +1,13 @@
+{
+  "width": 1600,
+  "height": 2560,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T19:00:05.104744+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "9dd7bf9ac09a793942080609bb50c37d200086f0afd94f6ca89e5332f948b756",
+  "file": "marketing/screenshots/tablet-10-journal.png",
+  "profile": "tablet-10",
+  "density_dpi": 300,
+  "screen": "journal",
+  "physical_device_validation": false
+}

@@ -1,0 +1,13 @@
+{
+  "width": 1200,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:57:31.301773+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "fa347fb690bbf383691068a4e03eb4222cb45b7dcc852ac0ab25ddf51e218316",
+  "file": "marketing/screenshots/tablet-7-workshop.png",
+  "profile": "tablet-7",
+  "density_dpi": 320,
+  "screen": "workshop",
+  "physical_device_validation": false
+}

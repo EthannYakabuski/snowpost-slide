@@ -1,0 +1,38 @@
+name: Publish review and Web build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: snowpost-pages
+  cancel-in-progress: false
+jobs:
+  pages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python tools/install_ci_godot.py "$RUNNER_TEMP/snowpost-godot"
+          echo "GODOT=$RUNNER_TEMP/snowpost-godot/Godot_v4.5.1-stable_linux.x86_64" >> "$GITHUB_ENV"
+      - run: |
+          mkdir -p build
+          touch build/.gdignore
+          python tools/build.py Web
+          python tools/verify_web_export.py build/site/play --output build/web-validation.json
+          python tools/make_review.py
+          python -c "from pathlib import Path; Path('build/site/index.html').write_text('<!doctype html><meta http-equiv=refresh content=0;url=review/ ><a href=review/>Open Snowpost Slide</a>')"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+      - uses: actions/deploy-pages@v4
+        id: deployment

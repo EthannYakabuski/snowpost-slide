@@ -1,0 +1,4 @@
+CatalogId,Name,Description,Metric,ScoreOrder,IconFilename,PlayGamesLeaderboardId
+postal_stars,Winter Route Stars,Total campaign stars,total_stars,LARGER_IS_BETTER,postal_stars.png,
+endless_post,Endless Postal Shift,Best endless score,endless_best,LARGER_IS_BETTER,endless_post.png,
+postal_xp,Postmaster Experience,Lifetime postal XP,xp,LARGER_IS_BETTER,postal_xp.png,

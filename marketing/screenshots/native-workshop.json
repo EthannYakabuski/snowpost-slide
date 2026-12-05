@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:50:32.247358+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "ba5226f01d0e0fbde52ae3ad90a84ff3012602a3922af07e057461c53bb304fa",
+  "file": "marketing/screenshots/native-workshop.png",
+  "profile": "phone",
+  "density_dpi": 440,
+  "screen": "workshop",
+  "physical_device_validation": false
+}

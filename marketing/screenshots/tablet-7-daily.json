@@ -1,0 +1,13 @@
+{
+  "width": 1200,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:57:46.915750+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "405fb76dc4c1745bed88111ff46fef7fb648e62c32f443c43506f6014e8e819d",
+  "file": "marketing/screenshots/tablet-7-daily.png",
+  "profile": "tablet-7",
+  "density_dpi": 320,
+  "screen": "daily",
+  "physical_device_validation": false
+}

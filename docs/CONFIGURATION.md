@@ -1,0 +1,11 @@
+# Owner configuration and release steps
+
+The prototype uses application ID `com.piledrivegames.snowpostslide`. Both Android presets are development exports, signed only where required with an isolated debug key. Supply your release signing setup separately; never publish the test key.
+
+1. Create/configure the Play Games project and Android OAuth app for the final package/signing certificate. Enable it in `platform/config.json` only after supplying `play_games.game_id` and all required ID mappings. Complete the worksheets under `marketing/play-games-achievements`; names and numeric targets match `game/catalog.json`. Test sign-in, standard unlocks, incremental progress, leaderboard scores and reconnect against real accounts. Local queued metrics are not evidence that the backend accepted them. Cloud-save synchronization is not implemented.
+2. Replace the AdMob application ID in both `project.godot` and `platform/config.json`, supply the three unit IDs and set the intended release test-mode flag. Debug builds deliberately continue selecting Google sample units. Configure the consent message in AdMob and test applicable regional consent and privacy-option variants. Review audience classification and age-related flags before release.
+3. Review the English store copy, feature graphic, icon and logical-profile screenshots. Check content rating, data safety, privacy policy, target audience, current store requirements and release signing. No policy compliance or production approval is implied by local checks.
+4. Import the validated achievement ZIP yourself if desired. This task did not access Play Console or publish/import anything. The archive is a proposed 20-achievement catalog totaling 690 points, with 10 standard and 10 incremental achievements. Review points/order before import.
+5. Run physical-device, accessibility, audio, balance and performance acceptance. Emulator logical sizes are layout checks, not physical tablet, foldable or 16 KB memory-page execution evidence. Static native alignment is reported separately.
+
+The configured CI uses standard hosted runners and three-day artifact retention. The prepared Pages workflow is manual. No repository Pages setting is changed by this package. See `CI_STATUS.md` for the observed authorization boundary and exact remote commit.

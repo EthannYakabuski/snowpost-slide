@@ -1,0 +1,13 @@
+{
+  "width": 1200,
+  "height": 1920,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T18:57:52.320538+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "ef618f3d981da46f9581a2846d9696adceddaeaf7f354f75da04cd80596858ce",
+  "file": "marketing/screenshots/tablet-7-play.png",
+  "profile": "tablet-7",
+  "density_dpi": 320,
+  "screen": "play",
+  "physical_device_validation": false
+}

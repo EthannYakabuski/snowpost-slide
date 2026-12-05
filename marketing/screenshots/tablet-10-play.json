@@ -1,0 +1,13 @@
+{
+  "width": 1600,
+  "height": 2560,
+  "source": "unmodified Android emulator framebuffer",
+  "utc": "2026-12-05T19:00:19.739138+00:00",
+  "apk_sha256": "b8f4143662b0abca955704b56e82141facad44ccb3e82415b94b17239d0c37b0",
+  "png_sha256": "3549dc9c7fdafb6b139c6a1a3c3215f31e9ed3396e3642358601abc24ccfa09e",
+  "file": "marketing/screenshots/tablet-10-play.png",
+  "profile": "tablet-10",
+  "density_dpi": 300,
+  "screen": "play",
+  "physical_device_validation": false
+}
