@@ -12,9 +12,10 @@ for name in ['.github/workflows/ci.yml']:
 for folder,prefix in [('build/site','web-and-review'),('build/android','android')]:
     for p in (R/folder).rglob('*'):
         if p.is_file():files[prefix+'/'+p.relative_to(R/folder).as_posix()]=p
-for name in ['model-tests.json','ui-tests.json','web-validation.json','source-audit.json','handoff.json']:
+for name in ['model-tests.json','ui-tests.json','platform-fixtures.json','runtime-verification.json','web-validation.json','source-audit.json','hosted-ci.json','handoff.json']:
     p=R/'build'/name
     if p.exists():files['verification/'+name]=p
+if (R/'build/START_HERE.md').exists():files['START_HERE.md']=R/'build/START_HERE.md'
 for name in files:
     assert not any(x in name.split('/') for x in ['.git','.godot','gradle','signing','userdata','__pycache__'])
     assert not name.endswith(('.keystore','.jks','.b64','.private.txt'))
