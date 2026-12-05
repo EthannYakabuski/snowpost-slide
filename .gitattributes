@@ -7,3 +7,6 @@
 *.ttf binary
 *.csv -text
 LICENSES/* -text
+
+# Achievement validation records the exact catalog bytes.
+game/catalog.json -text
